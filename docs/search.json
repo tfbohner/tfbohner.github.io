@@ -18,7 +18,7 @@
     "href": "resume.html#experience",
     "title": "Resume",
     "section": "Experience",
-    "text": "Experience\n\nData Validator (Contract), Handshake AI\nFeb 2026 – present\nBuild and evaluate QGIS geospatial workflows and validate AI-generated analyses against technical requirements.\n\n\nOperations & Analytics (Part-time), Tahoe Cruises\nMar 2026 – Sep 2026\nBuilt a photo-to-inventory automation for two boats and a storeroom.\n\n\nBiologist (statistical modeling), U.S. Geological Survey, Upper Midwest Environmental Sciences Center\nAug 2023 – Sep 2025\nCo-led turbine-level Bayesian models of bat fatalities at U.S. wind facilities; built national population-trend models; two published USGS software releases.\n\n\nPostdoctoral Researcher, University of Arizona & Arizona State University\nJul 2020 – Aug 2023\nGlobal forest drought risk from NASA GEDI lidar; tree-growth scaling from the International Tree-Ring Data Bank; Bayesian survey modeling of Lyme disease knowledge."
+    "text": "Experience\n\nData Validator (Contract), Handshake AI\nFeb 2026 – present\nBuild and evaluate QGIS geospatial workflows and validate AI-generated analyses against technical requirements.\n\n\nOperations & Analytics (Part-time), Tahoe Cruises\nMar 2026 – Sep 2026\nBuilt a photo-to-inventory automation for two boats and a storeroom.\n\n\nBiologist (statistical modeling), U.S. Geological Survey, Upper Midwest Environmental Sciences Center\nAug 2023 – Sep 2025\nCo-led turbine-level Bayesian models of bat fatalities at U.S. wind facilities; built national population-trend models; three published USGS software releases.\n\n\nPostdoctoral Researcher, University of Arizona & Arizona State University\nJul 2020 – Aug 2023\nGlobal forest drought risk from NASA GEDI lidar; tree-growth scaling from the International Tree-Ring Data Bank; Bayesian survey modeling of Lyme disease knowledge."
   },
   {
     "objectID": "resume.html#education",
@@ -39,7 +39,7 @@
     "href": "index.html#featured-work",
     "title": "Teresa Bohner",
     "section": "Featured work",
-    "text": "Featured work\n\n\nBat fatalities at U.S. wind facilities\nBayesian models in Stan that estimate turbine-level fatalities while correcting for uneven search effort. Two published USGS code releases.\nR · Stan · Bayesian hierarchical models\n\n\nForest drought risk from space\nNASA GEDI lidar forest structure combined with future drought projections across emissions scenarios to find the forests most at risk.\nR · HPC/SLURM · remote sensing\n\n\nCoors Field and pitch movement In progress\nA hierarchical model of how Denver’s altitude changes pitch movement, built on Statcast data with SQL and brms.\nSQL · DuckDB · brms\n\n\nAll projects →"
+    "text": "Featured work\n\n\nBat fatalities at U.S. wind facilities\nBayesian models in Stan that estimate turbine-level fatalities while correcting for uneven search effort. Part of three published USGS code releases.\nR · Stan · Bayesian hierarchical models\n\n\nForest drought risk from space\nNASA GEDI lidar forest structure combined with future drought projections across emissions scenarios to find the forests most at risk.\nR · HPC/SLURM · remote sensing\n\n\nCoors Field and pitch movement In progress\nA hierarchical model of how Denver’s altitude changes pitch movement, built on Statcast data with SQL and brms.\nSQL · DuckDB · brms\n\n\nAll projects →"
   },
   {
     "objectID": "index.html#how-i-work",
@@ -49,32 +49,102 @@
     "text": "How I work\n\nData quality first. Most of a project happens before the model: tracing anomalies to their source and reconciling records that don’t line up.\nModels I can defend. I compare competing model structures, check them with simulation, and report uncertainty honestly.\nBuilt for the people using it. From agency managers to boat crews, I design outputs around how people actually work."
   },
   {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
+    "section": "",
+    "text": "My full academic record: publications, software, presentations, teaching, and awards. For a shorter overview, see my resume."
+  },
+  {
+    "objectID": "cv.html#research-professional-appointments",
+    "href": "cv.html#research-professional-appointments",
+    "title": "CV",
+    "section": "Research & professional appointments",
+    "text": "Research & professional appointments\nBiologist, U.S. Geological Survey, Upper Midwest Environmental Sciences Center · Remote · 2023–2025\nPostdoctoral Researcher, University of Arizona & Arizona State University · Remote · 2020–2023\nGraduate Student Researcher, University of California, Riverside · 2014–2020\nResearch Technician, Rice University · Houston, TX · 2012–2014\nUndergraduate Research Assistant, Florida State University · Tallahassee, FL · 2011–2012"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "CV",
+    "section": "Education",
+    "text": "Education\nPhD, Plant Biology, University of California, Riverside · 2020\nBS, Biological Science, cum laude, Florida State University · 2011"
+  },
+  {
+    "objectID": "cv.html#publications",
+    "href": "cv.html#publications",
+    "title": "CV",
+    "section": "Publications",
+    "text": "Publications\n\nPublished\n\nLabuzzetta, C.J., A.M. Wiens, B.J. Udell, T. Bohner, A. Johnsen, M. Seymour, A. Lopez, T. Mai, W.E. Thogmartin, J.E. Diffendorfer, and B. Straw. The scope and severity of bat fatalities at U.S. wind energy facilities. PNAS.\nWiens, A.M., T. Bohner, B.J. Udell, and W.E. Thogmartin. 2026. Nonstationary demographic state-space models using unreplicated counts for species undergoing environmental stressors. Journal of Agricultural, Biological, and Environmental Statistics. doi:10.1007/s13253-025-00709-2\nLabuzzetta, C.J., A. Johnsen, A. Andress, T. Bohner, A. Grajal-Puche, M. Seymour, B. Straw, W.E. Thogmartin, B. Udell, A.M. Wiens, and J. Diffendorfer. 2026. Hierarchical mixture models and high-resolution monitoring data can inform siting and operational strategies to mitigate bat fatalities at wind turbines. Ecological Informatics 94: 103652.\nChacón-Labella, J., C. Hinojo-Hinojo, T. Bohner, M. Castorena, C. Violle, V. Vandvik, and B. Enquist. 2023. How to improve scaling from traits to ecosystem processes. Trends in Ecology & Evolution 38: 228–237.\nBohner, T., and J. Diez. 2021. Tree resistance and recovery from drought mediated by multiple abiotic and biotic processes across a large geographic gradient. Science of the Total Environment 789: 147744.\nDiez, J., R. Boone, T. Bohner, and O. Godoy. 2021. Frequency-dependent tree performance depends on climate. Ecology 102: e03284.\nDonald, M., T. Bohner, K. Kolis, A. Shadow, J. Rudgers, and T. Miller. 2021. Context-dependent variability in the population prevalence and individual fitness effects of plant-fungal symbiosis. Journal of Ecology 109: 847–859.\nBohner, T., and J. Diez. 2020. Extensive mismatches between species distributions and performance depend on functional traits. Ecology Letters 23: 33–44. doi:10.1111/ele.13396 · code\nCollins, C., T. Bohner, and J. Diez. 2019. Plant-soil feedbacks and facilitation influence the demography of herbaceous alpine species in response to woody plant range expansion. Frontiers in Ecology and Evolution 7: 417.\nCavazos, B.R., T. Bohner, M.L. Donald, M.E. Sneck, A. Shadow, M. Omacini, J.A. Rudgers, and T.E.X. Miller. 2018. Testing the roles of vertical transmission and drought stress in the prevalence of heritable fungal endophytes in annual grass populations. New Phytologist 219: 1075–1084.\nBladow, J.M., T. Bohner, and A. Winn. 2017. Comparisons of demography and inbreeding depression in introduced and wild populations of an endangered shrub. Natural Areas Journal 37: 294–308.\n\n\n\nIn review\n\nBohner, T., L. Duncanson, E. Nikolopoulos, A.E. Frazier, D.S.A. Araujo, C. Brock, D. Cui, C. Hinojo-Hinojo, J.M. Krieger, B. Maitner, C. Merow, G.M. Moulatlet, P.R. Roehrdanz, L. Song, and B. Enquist. Future drought and mortality risk for the world’s forests and tallest trees. Global Ecology and Biogeography.\nThogmartin, W.E., T. Bohner, A.M. Wiens, T.L. Cheng, B.J. Udell, B. Straw, J. Reichard, W.F. Frick, and B. Reichert. North American Bat Monitoring Program status and trends for winter-roosting bats. Journal of Applied Ecology.\n\n\n\nSubmitted\n\nHinojo-Hinojo, C., T. Bohner, J. Chacón-Labella, N. Falco, M. Goulden, B. Hemingway, C. Merow, E. Nikolopoulos, J. Wang, H. Wainwright, A. Frazier, and B. Enquist. Global shift in a key plant trait indicates a change in biosphere function. Nature Plants."
+  },
+  {
+    "objectID": "cv.html#software-releases",
+    "href": "cv.html#software-releases",
+    "title": "CV",
+    "section": "Software releases",
+    "text": "Software releases\n\nPublished\n\nLabuzzetta, C.J., A. Johnsen, T. Bohner, A.M. Wiens, B.J. Udell, M. Seymour, A. Andress, J. Diffendorfer, W.E. Thogmartin, and B. Straw. 2025. Software for a multi-species Bayesian hierarchical model of bat fatalities at wind turbines (v1.0.0). U.S. Geological Survey software release. doi:10.5066/P1HVFES6\nWiens, A.M., T.F. Bohner, B.J. Udell, and W.E. Thogmartin. 2025. Nonstationary demographic state-space models: R and JAGS code. U.S. Geological Survey software release. doi:10.5066/P14CU78E\nLabuzzetta, C.J., A.M. Wiens, B.J. Udell, T. Bohner, A. Johnsen, M. Seymour, A. Lopez, T. Mai, W.E. Thogmartin, J. Diffendorfer, and B. Straw. 2025. Software for a national model of bat fatalities at wind facilities (v1.0.0). U.S. Geological Survey software release. doi:10.5066/P1HPDQDM\n\n\n\nIn review\n\nJohnsen, A., T.F. Bohner, A.M. Wiens, and W.E. Thogmartin. North American Bat Monitoring Program status and trends for winter-roosting bats: R and JAGS code (v1.0.0). U.S. Geological Survey code release."
+  },
+  {
+    "objectID": "cv.html#research-presentations",
+    "href": "cv.html#research-presentations",
+    "title": "CV",
+    "section": "Research presentations",
+    "text": "Research presentations\n16 conference and stakeholder presentations (2014–2025), including the Wind Wildlife Research Meeting, NABat Summit, North American Symposium for Bat Research, American Geophysical Union, and Ecological Society of America. Full list in the PDF."
+  },
+  {
+    "objectID": "cv.html#teaching-mentoring",
+    "href": "cv.html#teaching-mentoring",
+    "title": "CV",
+    "section": "Teaching & mentoring",
+    "text": "Teaching & mentoring\n\nTeaching assistant, University of California, Riverside: Plant Ecology (2019); Ecology and Conservation Biology (2017–2019); Introductory Evolution and Ecology Laboratory (2016)\nResearch mentees: 1 graduate student (2024–2025) and 5 undergraduates (2016–2020)"
+  },
+  {
+    "objectID": "cv.html#additional-training",
+    "href": "cv.html#additional-training",
+    "title": "CV",
+    "section": "Additional training",
+    "text": "Additional training\n\nNorth American Dendroecological Fieldweek (2017)\nIntegral Projection Models, Max Planck Institute for Demographic Research, Rostock, Germany (2015)\nSpatial Ecology Summer School: spatiotemporal analysis and large-data processing with open-source software (2015)"
+  },
+  {
+    "objectID": "cv.html#honors-awards",
+    "href": "cv.html#honors-awards",
+    "title": "CV",
+    "section": "Honors & awards",
+    "text": "Honors & awards\n\nBotany & Plant Sciences Thomson Endowed Graduate Student Achievement Award, UC Riverside (2020)\nDr. Mir S. Mulla & Leila Mulla Endowed Scholarship, UC Riverside (2020)\nDissertation Year Program Fellowship, UC Riverside (2019)\nOutstanding Teaching Assistant Award, UC Riverside Graduate Division (2019)\nGAANN Fellowship (2016–2018)\nChancellor’s Distinguished Fellowship, UC Riverside (2014–2016)"
+  },
+  {
+    "objectID": "cv.html#service-outreach",
+    "href": "cv.html#service-outreach",
+    "title": "CV",
+    "section": "Service & outreach",
+    "text": "Service & outreach\n\nVolunteer Mentor, SOS Outreach, South Lake Tahoe (2024–present)\nCo-founder, R-Ladies Riverside (2019–2021)\nGirls Who Code Facilitator (2019–2020)\nCo-chair, Botany Graduate Student Association (2016–2017)"
+  },
+  {
     "objectID": "projects.html",
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "A selection of modeling, analytics, and automation work. Each entry says what I built, how, and who used it."
+    "text": "Professional work is from jobs: what I built, how, and who used it. Personal projects are things I build on my own to learn new tools and dig into questions I find fun."
   },
   {
-    "objectID": "projects.html#featured",
-    "href": "projects.html#featured",
+    "objectID": "projects.html#professional-work",
+    "href": "projects.html#professional-work",
     "title": "Projects",
-    "section": "Featured",
-    "text": "Featured\n\nBat fatalities at U.S. wind energy facilities\nU.S. Geological Survey · 2023–2025\nCo-led the turbine-level analysis and supported the national-scale analysis estimating bat fatalities at U.S. wind facilities.\n\n\nQuestion\n\n\nHow many bats are killed at individual turbines and facilities, when search effort differs widely between sites?\n\n\nApproach\n\n\nBayesian hierarchical models in Stan that account for varying search effort; simulation-based checks and bootstrapping to validate them.\n\n\nUsed for\n\n\nInforming wind-energy siting and operations decisions.\n\n\nCode\n\n\nTurbine-scale release · National-scale release (USGS)\n\n\n\n\nNational bat population trends\nU.S. Geological Survey · 2023–2025\n\n\nQuestion\n\n\nAre bat populations changing nationally, and did the trend shift at some point?\n\n\nApproach\n\n\nBayesian state-space (latent demographic) models in JAGS with a changepoint. Compared a shift in average growth rate against a shift in its variability and kept the structure the data supported.\n\n\nData\n\n\nMonitoring data from thousands of partner sites, cleaned and reconciled with source-data owners before modeling.\n\n\n\n\nGlobal forest drought risk\nPostdoctoral research, University of Arizona & Arizona State University · 2020–2023\n\n\nQuestion\n\n\nWhich of the world’s forests will be most susceptible to future drought?\n\n\nApproach\n\n\nCombined NASA GEDI lidar forest-structure data with future drought projections under different emissions scenarios. R workflows on a high-performance computing cluster (SLURM).\n\n\nCode\n\n\ngithub.com/tfbohner/big-trees-gedi-hdr\n\n\n\n\nWhat people know about Lyme disease\nPostdoctoral research · 2020–2023\n\n\nQuestion\n\n\nHow does Lyme disease knowledge differ between New York City and Block Island residents?\n\n\nApproach\n\n\nBayesian item response theory models (brms) of survey responses, analyzed alongside tick surveys from city parks.\n\n\nFinding\n\n\nNYC respondents had lower overall knowledge. In emerging urban risk areas, campaigns need to build basic awareness and encourage individual habits like tick checks and repellent, not rely on municipal intervention alone.\n\n\n\n\nPhoto-to-inventory automation\nTahoe Cruises · 2026\n\n\nProblem\n\n\nInventory for two boats and a storeroom kept falling out of date; staff wouldn’t reliably use spreadsheets.\n\n\nSolution\n\n\nRedesigned the workflow around what staff already do: they submit a photo, Gemini OCR extracts the items, and the inventory updates automatically. Built with AI-assisted code.\n\n\nLesson\n\n\nA technically sound system nobody uses isn’t a solution. Moving the complexity to the back end fixed adoption."
+    "section": "Professional work",
+    "text": "Professional work\n\nBat fatalities at U.S. wind energy facilities\nU.S. Geological Survey · 2023–2025\nCo-led the turbine-level analysis and supported the national-scale analysis estimating bat fatalities at U.S. wind facilities.\n\n\nQuestion\n\n\nHow many bats are killed at individual turbines and facilities, when search effort differs widely between sites?\n\n\nApproach\n\n\nBayesian hierarchical models in Stan that account for varying search effort; simulation-based checks and bootstrapping to validate them.\n\n\nUsed for\n\n\nInforming wind-energy siting and operations decisions.\n\n\nCode\n\n\nTurbine-scale release · National-scale release (USGS)\n\n\n\n\nNational bat population trends\nU.S. Geological Survey · 2023–2025\n\n\nQuestion\n\n\nAre bat populations changing nationally, and did the trend shift at some point?\n\n\nApproach\n\n\nBayesian state-space (latent demographic) models in JAGS with a changepoint. Compared a shift in average growth rate against a shift in its variability and kept the structure the data supported.\n\n\nData\n\n\nMonitoring data from thousands of partner sites, cleaned and reconciled with source-data owners before modeling.\n\n\nCode\n\n\nNonstationary demographic state-space models (R/JAGS) (USGS release); status-and-trends code release in review\n\n\n\n\nGlobal forest drought risk\nPostdoctoral research, University of Arizona & Arizona State University · 2020–2023\n\n\nQuestion\n\n\nWhich of the world’s forests will be most susceptible to future drought?\n\n\nApproach\n\n\nCombined NASA GEDI lidar forest-structure data with future drought projections under different emissions scenarios. R workflows on a high-performance computing cluster (SLURM).\n\n\nCode\n\n\ngithub.com/tfbohner/big-trees-gedi-hdr\n\n\n\n\nWhat people know about Lyme disease\nPostdoctoral research · 2020–2023\n\n\nQuestion\n\n\nHow does Lyme disease knowledge differ between New York City and Block Island residents?\n\n\nApproach\n\n\nBayesian item response theory models (brms) of survey responses, analyzed alongside tick surveys from city parks.\n\n\nFinding\n\n\nNYC respondents had lower overall knowledge. In emerging urban risk areas, campaigns need to build basic awareness and encourage individual habits like tick checks and repellent, not rely on municipal intervention alone.\n\n\n\n\nWhere western trees grow vs. where they thrive\nGraduate research, University of California, Riverside · 2014–2020\n\n\nQuestion\n\n\nAre western tree species found where they actually grow and survive best, and how does drought shape that?\n\n\nApproach\n\n\nUsed national Forest Inventory and Analysis (FIA) data to compare where species occur with how well they perform there (demographic patterns) in relation to drought.\n\n\nFinding\n\n\nSpecies distributions and performance were often mismatched, and functional traits helped explain where. Published 2020.\n\n\nCode\n\n\ngithub.com/tfbohner/western-tree-distributions-fia\n\n\n\n\nHow mountain forests weather drought\nGraduate research, University of California, Riverside · 2014–2020\n\n\nQuestion\n\n\nHow do montane trees resist and recover from drought, and how synchronized are those responses across trees and species?\n\n\nApproach\n\n\nDesigned and ran my own field study collecting tree-ring samples in Sierra Nevada mixed-conifer forests; analyzed drought responses, synchrony, and community dynamics with tree-ring time-series methods.\n\n\nFinding\n\n\nResistance and recovery from drought depended on multiple environmental and biological factors across a large geographic gradient. Published 2021.\n\n\n\n\nPhoto-to-inventory automation\nTahoe Cruises · 2026\n\n\nProblem\n\n\nInventory for two boats and a storeroom kept falling out of date; staff wouldn’t reliably use spreadsheets.\n\n\nSolution\n\n\nRedesigned the workflow around what staff already do: they submit a photo, Gemini OCR extracts the items, and the inventory updates automatically. Built with AI-assisted code.\n\n\nLesson\n\n\nA technically sound system nobody uses isn’t a solution. Moving the complexity to the back end fixed adoption."
   },
   {
-    "objectID": "projects.html#in-progress",
-    "href": "projects.html#in-progress",
+    "objectID": "projects.html#personal-projects",
+    "href": "projects.html#personal-projects",
     "title": "Projects",
-    "section": "In progress",
-    "text": "In progress\n\nCoors Field and pitch movement In progress\n\n\nQuestion\n\n\nHow much does Denver’s altitude change pitch movement, and how does that vary by pitcher and pitch type?\n\n\nApproach\n\n\nStatcast data queried with SQL in DuckDB; hierarchical Bayesian model in brms."
+    "section": "Personal projects",
+    "text": "Personal projects\n\nCoors Field and pitch movement In progress\nPersonal project · 2026\n\n\nQuestion\n\n\nHow much does Denver’s altitude change pitch movement, and how does that vary by pitcher and pitch type?\n\n\nApproach\n\n\nStatcast data queried with SQL in DuckDB; hierarchical Bayesian model in brms.\n\n\nWhy\n\n\nA chance to build a SQL-first pipeline on a large public dataset, applied to a question I find fun."
   },
   {
     "objectID": "projects.html#interactive-apps",
     "href": "projects.html#interactive-apps",
     "title": "Projects",
     "section": "Interactive apps",
-    "text": "Interactive apps\nShiny apps for exploring data without writing code.\n\nTree-ring detrending explorer: compare detrending methods on tree-ring series\nDrought selection: explore how drought events are identified in climate records\nGrowth–climate explorer: relate tree growth to climate variables\nGreenhouse lab companion: an app for undergraduates analyzing their own experiment data"
+    "text": "Interactive apps\nShiny apps I built during research for exploring data without writing code.\n\nTree-ring detrending explorer: compare detrending methods on tree-ring series\nDrought selection: explore how drought events are identified in climate records\nGrowth–climate explorer: relate tree growth to climate variables\nGreenhouse lab companion: an app for undergraduates analyzing their own experiment data"
   },
   {
     "objectID": "projects.html#tutorials",

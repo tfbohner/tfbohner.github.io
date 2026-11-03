@@ -26,7 +26,7 @@ I'm now bringing that work to industry, in data science and analytics roles in e
 
 ::: {.card-p}
 ### Bat fatalities at U.S. wind facilities
-Bayesian models in Stan that estimate turbine-level fatalities while correcting for uneven search effort. Two published USGS code releases.
+Bayesian models in Stan that estimate turbine-level fatalities while correcting for uneven search effort. Part of three published USGS code releases.
 
 [R · Stan · Bayesian hierarchical models]{.tags}
 :::

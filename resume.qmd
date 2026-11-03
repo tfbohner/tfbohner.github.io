@@ -34,7 +34,7 @@ Built a photo-to-inventory automation for two boats and a storeroom.
 ::: {.timeline-item}
 **Biologist (statistical modeling)**, U.S. Geological Survey, Upper Midwest Environmental Sciences Center\
 [Aug 2023 – Sep 2025]{.when}\
-Co-led turbine-level Bayesian models of bat fatalities at U.S. wind facilities; built national population-trend models; two published USGS software releases.
+Co-led turbine-level Bayesian models of bat fatalities at U.S. wind facilities; built national population-trend models; three published USGS software releases.
 :::
 
 ::: {.timeline-item}

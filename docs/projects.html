@@ -281,6 +281,10 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./resume.html"> 
 <span class="menu-text">Resume</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./cv.html"> 
+<span class="menu-text">CV</span></a>
+  </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
@@ -335,9 +339,9 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>A selection of modeling, analytics, and automation work. Each entry says what I built, how, and who used it.</p>
-<section id="featured" class="level2">
-<h2 class="anchored" data-anchor-id="featured">Featured</h2>
+<p><strong>Professional work</strong> is from jobs: what I built, how, and who used it. <strong>Personal projects</strong> are things I build on my own to learn new tools and dig into questions I find fun.</p>
+<section id="professional-work" class="level2">
+<h2 class="anchored" data-anchor-id="professional-work">Professional work</h2>
 <section id="bat-fatalities-at-u.s.-wind-energy-facilities" class="level3 project">
 <h3 class="anchored" data-anchor-id="bat-fatalities-at-u.s.-wind-energy-facilities">Bat fatalities at U.S. wind energy facilities</h3>
 <p><span class="meta">U.S. Geological Survey · 2023–2025</span></p>
@@ -391,6 +395,12 @@ Data
 <dd>
 Monitoring data from thousands of partner sites, cleaned and reconciled with source-data owners before modeling.
 </dd>
+<dt>
+Code
+</dt>
+<dd>
+<a href="https://doi.org/10.5066/P14CU78E">Nonstationary demographic state-space models (R/JAGS)</a> (USGS release); status-and-trends code release in review
+</dd>
 </dl>
 </section>
 <section id="global-forest-drought-risk" class="level3 project">
@@ -441,6 +451,60 @@ NYC respondents had lower overall knowledge. In emerging urban risk areas, campa
 </dd>
 </dl>
 </section>
+<section id="where-western-trees-grow-vs.-where-they-thrive" class="level3 project">
+<h3 class="anchored" data-anchor-id="where-western-trees-grow-vs.-where-they-thrive">Where western trees grow vs.&nbsp;where they thrive</h3>
+<p><span class="meta">Graduate research, University of California, Riverside · 2014–2020</span></p>
+<dl>
+<dt>
+Question
+</dt>
+<dd>
+Are western tree species found where they actually grow and survive best, and how does drought shape that?
+</dd>
+<dt>
+Approach
+</dt>
+<dd>
+Used national Forest Inventory and Analysis (FIA) data to compare where species occur with how well they perform there (demographic patterns) in relation to drought.
+</dd>
+<dt>
+Finding
+</dt>
+<dd>
+Species distributions and performance were often mismatched, and functional traits helped explain where. <a href="https://doi.org/10.1111/ele.13396">Published 2020</a>.
+</dd>
+<dt>
+Code
+</dt>
+<dd>
+<a href="https://github.com/tfbohner/western-tree-distributions-fia">github.com/tfbohner/western-tree-distributions-fia</a>
+</dd>
+</dl>
+</section>
+<section id="how-mountain-forests-weather-drought" class="level3 project">
+<h3 class="anchored" data-anchor-id="how-mountain-forests-weather-drought">How mountain forests weather drought</h3>
+<p><span class="meta">Graduate research, University of California, Riverside · 2014–2020</span></p>
+<dl>
+<dt>
+Question
+</dt>
+<dd>
+How do montane trees resist and recover from drought, and how synchronized are those responses across trees and species?
+</dd>
+<dt>
+Approach
+</dt>
+<dd>
+Designed and ran my own field study collecting tree-ring samples in Sierra Nevada mixed-conifer forests; analyzed drought responses, synchrony, and community dynamics with tree-ring time-series methods.
+</dd>
+<dt>
+Finding
+</dt>
+<dd>
+Resistance and recovery from drought depended on multiple environmental and biological factors across a large geographic gradient. Published 2021.
+</dd>
+</dl>
+</section>
 <section id="photo-to-inventory-automation" class="level3 project">
 <h3 class="anchored" data-anchor-id="photo-to-inventory-automation">Photo-to-inventory automation</h3>
 <p><span class="meta">Tahoe Cruises · 2026</span></p>
@@ -466,10 +530,11 @@ A technically sound system nobody uses isn’t a solution. Moving the complexity
 </dl>
 </section>
 </section>
-<section id="in-progress" class="level2">
-<h2 class="anchored" data-anchor-id="in-progress">In progress</h2>
+<section id="personal-projects" class="level2">
+<h2 class="anchored" data-anchor-id="personal-projects">Personal projects</h2>
 <section id="coors-field-and-pitch-movement-in-progress" class="level3 project">
 <h3 class="anchored" data-anchor-id="coors-field-and-pitch-movement-in-progress">Coors Field and pitch movement <span class="status">In progress</span></h3>
+<p><span class="meta">Personal project · 2026</span></p>
 <dl>
 <dt>
 Question
@@ -483,12 +548,18 @@ Approach
 <dd>
 Statcast data queried with SQL in DuckDB; hierarchical Bayesian model in brms.
 </dd>
+<dt>
+Why
+</dt>
+<dd>
+A chance to build a SQL-first pipeline on a large public dataset, applied to a question I find fun.
+</dd>
 </dl>
 </section>
 </section>
 <section id="interactive-apps" class="level2">
 <h2 class="anchored" data-anchor-id="interactive-apps">Interactive apps</h2>
-<p>Shiny apps for exploring data without writing code.</p>
+<p>Shiny apps I built during research for exploring data without writing code.</p>
 <ul>
 <li><a href="https://tfbohner.shinyapps.io/ShinyDetrending/">Tree-ring detrending explorer</a>: compare detrending methods on tree-ring series</li>
 <li><a href="https://tfbohner.shinyapps.io/DroughtSelection/">Drought selection</a>: explore how drought events are identified in climate records</li>

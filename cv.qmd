@@ -1,0 +1,90 @@
+---
+title: "CV"
+---
+
+My full academic record: publications, software, presentations, teaching, and awards. For a shorter overview, see my [resume](resume.qmd).
+
+::: {.btn-row}
+[Download CV (PDF)](cv.pdf){.solid}
+:::
+
+## Research & professional appointments
+
+**Biologist**, U.S. Geological Survey, Upper Midwest Environmental Sciences Center · Remote · 2023–2025\
+**Postdoctoral Researcher**, University of Arizona & Arizona State University · Remote · 2020–2023\
+**Graduate Student Researcher**, University of California, Riverside · 2014–2020\
+**Research Technician**, Rice University · Houston, TX · 2012–2014\
+**Undergraduate Research Assistant**, Florida State University · Tallahassee, FL · 2011–2012
+
+## Education
+
+**PhD, Plant Biology**, University of California, Riverside · 2020\
+**BS, Biological Science, cum laude**, Florida State University · 2011
+
+## Publications
+
+### Published
+
+1. Labuzzetta, C.J., A.M. Wiens, B.J. Udell, **T. Bohner**, A. Johnsen, M. Seymour, A. Lopez, T. Mai, W.E. Thogmartin, J.E. Diffendorfer, and B. Straw. The scope and severity of bat fatalities at U.S. wind energy facilities. *PNAS.*
+2. Wiens, A.M., **T. Bohner**, B.J. Udell, and W.E. Thogmartin. 2026. Nonstationary demographic state-space models using unreplicated counts for species undergoing environmental stressors. *Journal of Agricultural, Biological, and Environmental Statistics.* [doi:10.1007/s13253-025-00709-2](https://doi.org/10.1007/s13253-025-00709-2)
+3. Labuzzetta, C.J., A. Johnsen, A. Andress, **T. Bohner**, A. Grajal-Puche, M. Seymour, B. Straw, W.E. Thogmartin, B. Udell, A.M. Wiens, and J. Diffendorfer. 2026. Hierarchical mixture models and high-resolution monitoring data can inform siting and operational strategies to mitigate bat fatalities at wind turbines. *Ecological Informatics* 94: 103652.
+4. Chacón-Labella, J., C. Hinojo-Hinojo, **T. Bohner**, M. Castorena, C. Violle, V. Vandvik, and B. Enquist. 2023. How to improve scaling from traits to ecosystem processes. *Trends in Ecology & Evolution* 38: 228–237.
+5. **Bohner, T.**, and J. Diez. 2021. Tree resistance and recovery from drought mediated by multiple abiotic and biotic processes across a large geographic gradient. *Science of the Total Environment* 789: 147744.
+6. Diez, J., R. Boone, **T. Bohner**, and O. Godoy. 2021. Frequency-dependent tree performance depends on climate. *Ecology* 102: e03284.
+7. Donald, M., **T. Bohner**, K. Kolis, A. Shadow, J. Rudgers, and T. Miller. 2021. Context-dependent variability in the population prevalence and individual fitness effects of plant-fungal symbiosis. *Journal of Ecology* 109: 847–859.
+8. **Bohner, T.**, and J. Diez. 2020. Extensive mismatches between species distributions and performance depend on functional traits. *Ecology Letters* 23: 33–44. [doi:10.1111/ele.13396](https://doi.org/10.1111/ele.13396) · [code](https://github.com/tfbohner/western-tree-distributions-fia)
+9. Collins, C., **T. Bohner**, and J. Diez. 2019. Plant-soil feedbacks and facilitation influence the demography of herbaceous alpine species in response to woody plant range expansion. *Frontiers in Ecology and Evolution* 7: 417.
+10. Cavazos, B.R., **T. Bohner**, M.L. Donald, M.E. Sneck, A. Shadow, M. Omacini, J.A. Rudgers, and T.E.X. Miller. 2018. Testing the roles of vertical transmission and drought stress in the prevalence of heritable fungal endophytes in annual grass populations. *New Phytologist* 219: 1075–1084.
+11. Bladow, J.M., **T. Bohner**, and A. Winn. 2017. Comparisons of demography and inbreeding depression in introduced and wild populations of an endangered shrub. *Natural Areas Journal* 37: 294–308.
+
+### In review
+
+1. **Bohner, T.**, L. Duncanson, E. Nikolopoulos, A.E. Frazier, D.S.A. Araujo, C. Brock, D. Cui, C. Hinojo-Hinojo, J.M. Krieger, B. Maitner, C. Merow, G.M. Moulatlet, P.R. Roehrdanz, L. Song, and B. Enquist. Future drought and mortality risk for the world's forests and tallest trees. *Global Ecology and Biogeography.*
+2. Thogmartin, W.E., **T. Bohner**, A.M. Wiens, T.L. Cheng, B.J. Udell, B. Straw, J. Reichard, W.F. Frick, and B. Reichert. North American Bat Monitoring Program status and trends for winter-roosting bats. *Journal of Applied Ecology.*
+
+### Submitted
+
+1. Hinojo-Hinojo, C., **T. Bohner**, J. Chacón-Labella, N. Falco, M. Goulden, B. Hemingway, C. Merow, E. Nikolopoulos, J. Wang, H. Wainwright, A. Frazier, and B. Enquist. Global shift in a key plant trait indicates a change in biosphere function. *Nature Plants.*
+
+## Software releases
+
+### Published
+
+1. Labuzzetta, C.J., A. Johnsen, **T. Bohner**, A.M. Wiens, B.J. Udell, M. Seymour, A. Andress, J. Diffendorfer, W.E. Thogmartin, and B. Straw. 2025. Software for a multi-species Bayesian hierarchical model of bat fatalities at wind turbines (v1.0.0). U.S. Geological Survey software release. [doi:10.5066/P1HVFES6](https://doi.org/10.5066/P1HVFES6)
+2. Wiens, A.M., **T.F. Bohner**, B.J. Udell, and W.E. Thogmartin. 2025. Nonstationary demographic state-space models: R and JAGS code. U.S. Geological Survey software release. [doi:10.5066/P14CU78E](https://doi.org/10.5066/P14CU78E)
+3. Labuzzetta, C.J., A.M. Wiens, B.J. Udell, **T. Bohner**, A. Johnsen, M. Seymour, A. Lopez, T. Mai, W.E. Thogmartin, J. Diffendorfer, and B. Straw. 2025. Software for a national model of bat fatalities at wind facilities (v1.0.0). U.S. Geological Survey software release. [doi:10.5066/P1HPDQDM](https://doi.org/10.5066/P1HPDQDM)
+
+### In review
+
+1. Johnsen, A., **T.F. Bohner**, A.M. Wiens, and W.E. Thogmartin. North American Bat Monitoring Program status and trends for winter-roosting bats: R and JAGS code (v1.0.0). U.S. Geological Survey code release.
+
+## Research presentations
+
+16 conference and stakeholder presentations (2014–2025), including the Wind Wildlife Research Meeting, NABat Summit, North American Symposium for Bat Research, American Geophysical Union, and Ecological Society of America. Full list in the [PDF](cv.pdf).
+
+## Teaching & mentoring
+
+- Teaching assistant, University of California, Riverside: Plant Ecology (2019); Ecology and Conservation Biology (2017–2019); Introductory Evolution and Ecology Laboratory (2016)
+- Research mentees: 1 graduate student (2024–2025) and 5 undergraduates (2016–2020)
+
+## Additional training
+
+- North American Dendroecological Fieldweek (2017)
+- Integral Projection Models, Max Planck Institute for Demographic Research, Rostock, Germany (2015)
+- Spatial Ecology Summer School: spatiotemporal analysis and large-data processing with open-source software (2015)
+
+## Honors & awards
+
+- Botany & Plant Sciences Thomson Endowed Graduate Student Achievement Award, UC Riverside (2020)
+- Dr. Mir S. Mulla & Leila Mulla Endowed Scholarship, UC Riverside (2020)
+- Dissertation Year Program Fellowship, UC Riverside (2019)
+- Outstanding Teaching Assistant Award, UC Riverside Graduate Division (2019)
+- GAANN Fellowship (2016–2018)
+- Chancellor's Distinguished Fellowship, UC Riverside (2014–2016)
+
+## Service & outreach
+
+- Volunteer Mentor, SOS Outreach, South Lake Tahoe (2024–present)
+- Co-founder, R-Ladies Riverside (2019–2021)
+- Girls Who Code Facilitator (2019–2020)
+- Co-chair, Botany Graduate Student Association (2016–2017)
