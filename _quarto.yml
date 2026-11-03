@@ -1,0 +1,39 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Teresa Bohner"
+  site-url: "https://tfbohner.github.io"
+  description: "Data scientist: Bayesian modeling, R, SQL, and geospatial analysis."
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: projects.qmd
+        text: Projects
+      - href: resume.qmd
+        text: Resume
+    right:
+      - icon: github
+        href: https://github.com/tfbohner
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/teresa-bohner
+        aria-label: LinkedIn
+      - icon: envelope
+        href: mailto:teresa.f.bohner@gmail.com
+        aria-label: Email
+  page-footer:
+    left: "© 2026 Teresa Bohner"
+    right: "Built with [Quarto](https://quarto.org) · hosted on GitHub Pages"
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+      dark: [cosmo, styles-dark.scss]
+    toc: false
+    page-layout: article
+    smooth-scroll: true
+    link-external-newwindow: true

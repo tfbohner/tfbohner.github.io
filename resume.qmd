@@ -1,0 +1,49 @@
+---
+title: "Resume"
+---
+
+::: {.btn-row}
+[Download resume (PDF)](resume.pdf){.solid}
+[LinkedIn](https://www.linkedin.com/in/teresa-bohner)
+:::
+
+## Skills
+
+**Modeling:** Bayesian hierarchical and multilevel models, GLMs, state-space and time-series models, changepoint models, item response theory, simulation-based model checking, bootstrapping
+
+**Languages & data:** R (expert: tidyverse, data.table, brms, Stan, JAGS), SQL (certification in progress), Python (introductory), Git/GitHub, Bash, HPC/SLURM
+
+**Visualization & reporting:** ggplot2, Shiny, R Markdown, Quarto
+
+**Geospatial:** QGIS, ArcGIS, raster and lidar data
+
+## Experience
+
+::: {.timeline-item}
+**Data Validator (Contract)**, Handshake AI\
+[Feb 2026 – present]{.when}\
+Build and evaluate QGIS geospatial workflows and validate AI-generated analyses against technical requirements.
+:::
+
+::: {.timeline-item}
+**Operations & Analytics (Part-time)**, Tahoe Cruises\
+[Mar 2026 – Sep 2026]{.when}\
+Built a photo-to-inventory automation for two boats and a storeroom.
+:::
+
+::: {.timeline-item}
+**Biologist (statistical modeling)**, U.S. Geological Survey, Upper Midwest Environmental Sciences Center\
+[Aug 2023 – Sep 2025]{.when}\
+Co-led turbine-level Bayesian models of bat fatalities at U.S. wind facilities; built national population-trend models; two published USGS software releases.
+:::
+
+::: {.timeline-item}
+**Postdoctoral Researcher**, University of Arizona & Arizona State University\
+[Jul 2020 – Aug 2023]{.when}\
+Global forest drought risk from NASA GEDI lidar; tree-growth scaling from the International Tree-Ring Data Bank; Bayesian survey modeling of Lyme disease knowledge.
+:::
+
+## Education
+
+**PhD, Plant Biology**, University of California, Riverside (2020)\
+**BS, Biological Science, cum laude**, Florida State University (2011)

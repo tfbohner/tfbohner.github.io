@@ -1,0 +1,56 @@
+---
+pagetitle: "Teresa Bohner | Data Scientist"
+---
+
+::: {.hero}
+# Teresa Bohner
+
+[Data scientist · Bayesian modeling · R · SQL · geospatial]{.tagline}
+
+[I build statistical models on large, messy, multi-source data and turn them into estimates people make decisions with.]{.lede}
+
+Most recently at the U.S. Geological Survey, I co-led the turbine-level models behind estimates of bat fatalities at U.S. wind energy facilities, built to inform siting and operations, and built national population-trend models for a monitoring program drawing on thousands of partner sites. Before that, I modeled global forest drought risk from NASA lidar data and analyzed public-health survey data.
+
+I'm now bringing that work to industry, in data science and analytics roles in energy, climate, and beyond. Open to remote and Denver-area roles.
+
+::: {.btn-row}
+[See projects](projects.qmd){.solid}
+[Resume](resume.qmd)
+[Email me](mailto:teresa.f.bohner@gmail.com)
+:::
+:::
+
+## Featured work
+
+::: {.cards}
+
+::: {.card-p}
+### Bat fatalities at U.S. wind facilities
+Bayesian models in Stan that estimate turbine-level fatalities while correcting for uneven search effort. Two published USGS code releases.
+
+[R · Stan · Bayesian hierarchical models]{.tags}
+:::
+
+::: {.card-p}
+### Forest drought risk from space
+NASA GEDI lidar forest structure combined with future drought projections across emissions scenarios to find the forests most at risk.
+
+[R · HPC/SLURM · remote sensing]{.tags}
+:::
+
+::: {.card-p}
+### Coors Field and pitch movement [In progress]{.status}
+A hierarchical model of how Denver's altitude changes pitch movement, built on Statcast data with SQL and brms.
+
+[SQL · DuckDB · brms]{.tags}
+:::
+
+:::
+
+[All projects →](projects.qmd)
+
+## How I work
+
+- **Data quality first.** Most of a project happens before the model: tracing anomalies to their source and reconciling records that don't line up.
+- **Models I can defend.** I compare competing model structures, check them with simulation, and report uncertainty honestly.
+- **Built for the people using it.** From agency managers to boat crews, I design outputs around how people actually work.

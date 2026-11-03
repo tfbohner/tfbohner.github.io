@@ -1,0 +1,89 @@
+---
+title: "Projects"
+---
+
+A selection of modeling, analytics, and automation work. Each entry says what I built, how, and who used it.
+
+## Featured
+
+::: {.project}
+### Bat fatalities at U.S. wind energy facilities
+[U.S. Geological Survey · 2023–2025]{.meta}
+
+Co-led the turbine-level analysis and supported the national-scale analysis estimating bat fatalities at U.S. wind facilities.
+
+<dl>
+<dt>Question</dt><dd>How many bats are killed at individual turbines and facilities, when search effort differs widely between sites?</dd>
+<dt>Approach</dt><dd>Bayesian hierarchical models in Stan that account for varying search effort; simulation-based checks and bootstrapping to validate them.</dd>
+<dt>Used for</dt><dd>Informing wind-energy siting and operations decisions.</dd>
+<dt>Code</dt><dd>[Turbine-scale release](https://code.usgs.gov/fort/nabat/bats-and-wind/turbine-bats-and-wind) · [National-scale release](https://code.usgs.gov/fort/nabat/bats-and-wind/national-bats-and-wind) (USGS)</dd>
+</dl>
+:::
+
+::: {.project}
+### National bat population trends
+[U.S. Geological Survey · 2023–2025]{.meta}
+
+<dl>
+<dt>Question</dt><dd>Are bat populations changing nationally, and did the trend shift at some point?</dd>
+<dt>Approach</dt><dd>Bayesian state-space (latent demographic) models in JAGS with a changepoint. Compared a shift in average growth rate against a shift in its variability and kept the structure the data supported.</dd>
+<dt>Data</dt><dd>Monitoring data from thousands of partner sites, cleaned and reconciled with source-data owners before modeling.</dd>
+</dl>
+:::
+
+::: {.project}
+### Global forest drought risk
+[Postdoctoral research, University of Arizona & Arizona State University · 2020–2023]{.meta}
+
+<dl>
+<dt>Question</dt><dd>Which of the world's forests will be most susceptible to future drought?</dd>
+<dt>Approach</dt><dd>Combined NASA GEDI lidar forest-structure data with future drought projections under different emissions scenarios. R workflows on a high-performance computing cluster (SLURM).</dd>
+<dt>Code</dt><dd>[github.com/tfbohner/big-trees-gedi-hdr](https://github.com/tfbohner/big-trees-gedi-hdr)</dd>
+</dl>
+:::
+
+::: {.project}
+### What people know about Lyme disease
+[Postdoctoral research · 2020–2023]{.meta}
+
+<dl>
+<dt>Question</dt><dd>How does Lyme disease knowledge differ between New York City and Block Island residents?</dd>
+<dt>Approach</dt><dd>Bayesian item response theory models (brms) of survey responses, analyzed alongside tick surveys from city parks.</dd>
+<dt>Finding</dt><dd>NYC respondents had lower overall knowledge. In emerging urban risk areas, campaigns need to build basic awareness and encourage individual habits like tick checks and repellent, not rely on municipal intervention alone.</dd>
+</dl>
+:::
+
+::: {.project}
+### Photo-to-inventory automation
+[Tahoe Cruises · 2026]{.meta}
+
+<dl>
+<dt>Problem</dt><dd>Inventory for two boats and a storeroom kept falling out of date; staff wouldn't reliably use spreadsheets.</dd>
+<dt>Solution</dt><dd>Redesigned the workflow around what staff already do: they submit a photo, Gemini OCR extracts the items, and the inventory updates automatically. Built with AI-assisted code.</dd>
+<dt>Lesson</dt><dd>A technically sound system nobody uses isn't a solution. Moving the complexity to the back end fixed adoption.</dd>
+</dl>
+:::
+
+## In progress
+
+::: {.project}
+### Coors Field and pitch movement [In progress]{.status}
+<dl>
+<dt>Question</dt><dd>How much does Denver's altitude change pitch movement, and how does that vary by pitcher and pitch type?</dd>
+<dt>Approach</dt><dd>Statcast data queried with SQL in DuckDB; hierarchical Bayesian model in brms.</dd>
+</dl>
+:::
+
+## Interactive apps
+
+Shiny apps for exploring data without writing code.
+
+- [Tree-ring detrending explorer](https://tfbohner.shinyapps.io/ShinyDetrending/): compare detrending methods on tree-ring series
+- [Drought selection](https://tfbohner.shinyapps.io/DroughtSelection/): explore how drought events are identified in climate records
+- [Growth–climate explorer](https://tfbohner.shinyapps.io/GrowthClimate/): relate tree growth to climate variables
+- [Greenhouse lab companion](https://tfbohner.shinyapps.io/shiny_lab/): an app for undergraduates analyzing their own experiment data
+
+## Tutorials
+
+- [Bayesian hierarchical modeling with brms](https://tfbohner.github.io/Feb-5-labmeeting/brms_tutorial_feb5.html): workshop for a University of Arizona research group
+- [Intro to ggplot2](https://tfbohner.github.io/ggplot2-workshop/r_ladies_ggplot_nov.html): hands-on session for R-Ladies Riverside

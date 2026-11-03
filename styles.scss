@@ -1,0 +1,63 @@
+/*-- scss:defaults --*/
+// Palette: forest green accent on warm neutral
+$primary: #2f6b4f;
+$body-bg: #fbfaf7;
+$body-color: #22261f;
+$link-color: #2f6b4f;
+$navbar-bg: #fbfaf7;
+$navbar-fg: #22261f;
+$footer-bg: #fbfaf7;
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+$headings-font-weight: 650;
+$card-bg: #ffffff;
+$border-color: #e4e1d8;
+$muted: #5f6659;
+
+/*-- scss:rules --*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;650;750&display=swap');
+
+body { line-height: 1.6; }
+
+.navbar { border-bottom: 1px solid $border-color; }
+.navbar-brand .navbar-title { font-weight: 750; letter-spacing: -0.01em; }
+
+.hero { padding: 2.5rem 0 1.5rem; }
+.hero h1 { font-size: 2.6rem; font-weight: 750; letter-spacing: -0.02em; margin-bottom: 0.25rem; border: none; }
+.hero .tagline { font-size: 1.15rem; color: $primary; font-weight: 500; margin-bottom: 1.25rem; }
+.hero .lede { font-size: 1.1rem; max-width: 42rem; }
+
+.btn-row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.25rem; }
+.btn-row a {
+  display: inline-block; padding: 0.45rem 1rem; border-radius: 999px;
+  border: 1px solid $primary; text-decoration: none; font-weight: 500; font-size: 0.95rem;
+}
+.btn-row a.solid { background: $primary; color: #fff; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 1rem 0 2rem; }
+.card-p {
+  background: $card-bg; border: 1px solid $border-color; border-radius: 12px;
+  padding: 1.1rem 1.2rem; display: flex; flex-direction: column;
+}
+.card-p h3 { font-size: 1.05rem; margin: 0 0 0.35rem; border: none; }
+.card-p p { font-size: 0.95rem; margin-bottom: 0.6rem; }
+.card-p .tags { margin-top: auto; font-size: 0.8rem; color: $muted; }
+
+.project { border-top: 1px solid $border-color; padding: 1.5rem 0; }
+.project h3 { margin-top: 0; border: none; }
+.project .meta { font-size: 0.9rem; color: $muted; margin-bottom: 0.6rem; }
+.project dl { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0.25rem 1rem; margin: 0.5rem 0 0; }
+.project dt { font-weight: 600; font-size: 0.9rem; color: $muted; }
+.project dd { margin: 0; }
+@media (max-width: 576px) {
+  .project dl { grid-template-columns: 1fr; }
+  .project dd { margin-bottom: 0.5rem; }
+  .hero h1 { font-size: 2.1rem; }
+}
+
+.status { display: inline-block; font-size: 0.75rem; font-weight: 600; padding: 0.1rem 0.55rem;
+  border-radius: 999px; background: rgba($primary, 0.12); color: $primary; vertical-align: middle; margin-left: 0.4rem; }
+
+.timeline-item { margin-bottom: 1.1rem; }
+.timeline-item .when { font-size: 0.9rem; color: $muted; }
+
+h2 { font-weight: 700; margin-top: 2.25rem; border-bottom: none; }
