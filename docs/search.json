@@ -1,54 +1,5 @@
 [
   {
-    "objectID": "resume.html",
-    "href": "resume.html",
-    "title": "Resume",
-    "section": "",
-    "text": "Download resume (PDF) LinkedIn"
-  },
-  {
-    "objectID": "resume.html#skills",
-    "href": "resume.html#skills",
-    "title": "Resume",
-    "section": "Skills",
-    "text": "Skills\nModeling: Bayesian hierarchical and multilevel models, GLMs, state-space and time-series models, changepoint models, item response theory, simulation-based model checking, bootstrapping\nLanguages & data: R (expert: tidyverse, data.table, brms, Stan, JAGS), SQL (certification in progress), Python (introductory), Git/GitHub, Bash, HPC/SLURM\nVisualization & reporting: ggplot2, Shiny, R Markdown, Quarto\nGeospatial: QGIS, ArcGIS, raster and lidar data"
-  },
-  {
-    "objectID": "resume.html#experience",
-    "href": "resume.html#experience",
-    "title": "Resume",
-    "section": "Experience",
-    "text": "Experience\n\nData Validator (Contract), Handshake AI\nFeb 2026 – present\nBuild and evaluate QGIS geospatial workflows and validate AI-generated analyses against technical requirements.\n\n\nOperations & Analytics (Part-time), Tahoe Cruises\nMar 2026 – Sep 2026\nBuilt a photo-to-inventory automation for two boats and a storeroom.\n\n\nBiologist (statistical modeling), U.S. Geological Survey, Upper Midwest Environmental Sciences Center\nAug 2023 – Sep 2025\nCo-led turbine-level Bayesian models of bat fatalities at U.S. wind facilities; built national population-trend models; three published USGS software releases.\n\n\nPostdoctoral Researcher, University of Arizona & Arizona State University\nJul 2020 – Aug 2023\nGlobal forest drought risk from NASA GEDI lidar; tree-growth scaling from the International Tree-Ring Data Bank; Bayesian survey modeling of Lyme disease knowledge."
-  },
-  {
-    "objectID": "resume.html#education",
-    "href": "resume.html#education",
-    "title": "Resume",
-    "section": "Education",
-    "text": "Education\nPhD, Plant Biology, University of California, Riverside (2020)\nBS, Biological Science, cum laude, Florida State University (2011)"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Teresa Bohner",
-    "section": "",
-    "text": "Data scientist · Bayesian modeling · R · SQL · geospatial\nI build statistical models on large, messy, multi-source data and turn them into estimates people make decisions with.\nMost recently at the U.S. Geological Survey, I co-led the turbine-level models behind estimates of bat fatalities at U.S. wind energy facilities, built to inform siting and operations, and built national population-trend models for a monitoring program drawing on thousands of partner sites. Before that, I modeled global forest drought risk from NASA lidar data and analyzed public-health survey data.\nI’m now bringing that work to industry, in data science and analytics roles in energy, climate, and beyond. Open to remote and Denver-area roles.\n\nSee projects Resume Email me"
-  },
-  {
-    "objectID": "index.html#featured-work",
-    "href": "index.html#featured-work",
-    "title": "Teresa Bohner",
-    "section": "Featured work",
-    "text": "Featured work\n\n\nBat fatalities at U.S. wind facilities\nBayesian models in Stan that estimate turbine-level fatalities while correcting for uneven search effort. Part of three published USGS code releases.\nR · Stan · Bayesian hierarchical models\n\n\nForest drought risk from space\nNASA GEDI lidar forest structure combined with future drought projections across emissions scenarios to find the forests most at risk.\nR · HPC/SLURM · remote sensing\n\n\nCoors Field and pitch movement In progress\nA hierarchical model of how Denver’s altitude changes pitch movement, built on Statcast data with SQL and brms.\nSQL · DuckDB · brms\n\n\nAll projects →"
-  },
-  {
-    "objectID": "index.html#how-i-work",
-    "href": "index.html#how-i-work",
-    "title": "Teresa Bohner",
-    "section": "How I work",
-    "text": "How I work\n\nData quality first. Most of a project happens before the model: tracing anomalies to their source and reconciling records that don’t line up.\nModels I can defend. I compare competing model structures, check them with simulation, and report uncertainty honestly.\nBuilt for the people using it. From agency managers to boat crews, I design outputs around how people actually work."
-  },
-  {
     "objectID": "cv.html",
     "href": "cv.html",
     "title": "CV",
@@ -133,13 +84,6 @@
     "text": "Professional work\n\nBat fatalities at U.S. wind energy facilities\nU.S. Geological Survey · 2023–2025\nCo-led the turbine-level analysis and supported the national-scale analysis estimating bat fatalities at U.S. wind facilities.\n\n\nQuestion\n\n\nHow many bats are killed at individual turbines and facilities, when search effort differs widely between sites?\n\n\nApproach\n\n\nBayesian hierarchical models in Stan that account for varying search effort; simulation-based checks and bootstrapping to validate them.\n\n\nUsed for\n\n\nInforming wind-energy siting and operations decisions.\n\n\nCode\n\n\nTurbine-scale release · National-scale release (USGS)\n\n\n\n\nNational bat population trends\nU.S. Geological Survey · 2023–2025\n\n\nQuestion\n\n\nAre bat populations changing nationally, and did the trend shift at some point?\n\n\nApproach\n\n\nBayesian state-space (latent demographic) models in JAGS with a changepoint. Compared a shift in average growth rate against a shift in its variability and kept the structure the data supported.\n\n\nData\n\n\nMonitoring data from thousands of partner sites, cleaned and reconciled with source-data owners before modeling.\n\n\nCode\n\n\nNonstationary demographic state-space models (R/JAGS) (USGS release); status-and-trends code release in review\n\n\n\n\nGlobal forest drought risk\nPostdoctoral research, University of Arizona & Arizona State University · 2020–2023\n\n\nQuestion\n\n\nWhich of the world’s forests will be most susceptible to future drought?\n\n\nApproach\n\n\nCombined NASA GEDI lidar forest-structure data with future drought projections under different emissions scenarios. R workflows on a high-performance computing cluster (SLURM).\n\n\nCode\n\n\ngithub.com/tfbohner/big-trees-gedi-hdr\n\n\n\n\nWhat people know about Lyme disease\nPostdoctoral research · 2020–2023\n\n\nQuestion\n\n\nHow does Lyme disease knowledge differ between New York City and Block Island residents?\n\n\nApproach\n\n\nBayesian item response theory models (brms) of survey responses, analyzed alongside tick surveys from city parks.\n\n\nFinding\n\n\nNYC respondents had lower overall knowledge. In emerging urban risk areas, campaigns need to build basic awareness and encourage individual habits like tick checks and repellent, not rely on municipal intervention alone.\n\n\n\n\nWhere western trees grow vs. where they thrive\nGraduate research, University of California, Riverside · 2014–2020\n\n\nQuestion\n\n\nAre western tree species found where they actually grow and survive best, and how does drought shape that?\n\n\nApproach\n\n\nUsed national Forest Inventory and Analysis (FIA) data to compare where species occur with how well they perform there (demographic patterns) in relation to drought.\n\n\nFinding\n\n\nSpecies distributions and performance were often mismatched, and functional traits helped explain where. Published 2020.\n\n\nCode\n\n\ngithub.com/tfbohner/western-tree-distributions-fia\n\n\n\n\nHow mountain forests weather drought\nGraduate research, University of California, Riverside · 2014–2020\n\n\nQuestion\n\n\nHow do montane trees resist and recover from drought, and how synchronized are those responses across trees and species?\n\n\nApproach\n\n\nDesigned and ran my own field study collecting tree-ring samples in Sierra Nevada mixed-conifer forests; analyzed drought responses, synchrony, and community dynamics with tree-ring time-series methods.\n\n\nFinding\n\n\nResistance and recovery from drought depended on multiple environmental and biological factors across a large geographic gradient. Published 2021.\n\n\n\n\nPhoto-to-inventory automation\nTahoe Cruises · 2026\n\n\nProblem\n\n\nInventory for two boats and a storeroom kept falling out of date; staff wouldn’t reliably use spreadsheets.\n\n\nSolution\n\n\nRedesigned the workflow around what staff already do: they submit a photo, Gemini OCR extracts the items, and the inventory updates automatically. Built with AI-assisted code.\n\n\nLesson\n\n\nA technically sound system nobody uses isn’t a solution. Moving the complexity to the back end fixed adoption."
   },
   {
-    "objectID": "projects.html#personal-projects",
-    "href": "projects.html#personal-projects",
-    "title": "Projects",
-    "section": "Personal projects",
-    "text": "Personal projects\n\nCoors Field and pitch movement In progress\nPersonal project · 2026\n\n\nQuestion\n\n\nHow much does Denver’s altitude change pitch movement, and how does that vary by pitcher and pitch type?\n\n\nApproach\n\n\nStatcast data queried with SQL in DuckDB; hierarchical Bayesian model in brms.\n\n\nWhy\n\n\nA chance to build a SQL-first pipeline on a large public dataset, applied to a question I find fun."
-  },
-  {
     "objectID": "projects.html#interactive-apps",
     "href": "projects.html#interactive-apps",
     "title": "Projects",
@@ -152,5 +96,54 @@
     "title": "Projects",
     "section": "Tutorials",
     "text": "Tutorials\n\nBayesian hierarchical modeling with brms: workshop for a University of Arizona research group\nIntro to ggplot2: hands-on session for R-Ladies Riverside"
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "LinkedIn"
+  },
+  {
+    "objectID": "resume.html#skills",
+    "href": "resume.html#skills",
+    "title": "Resume",
+    "section": "Skills",
+    "text": "Skills\nModeling: Bayesian hierarchical and multilevel models, GLMs, state-space and time-series models, changepoint models, item response theory, simulation-based model checking, bootstrapping\nLanguages & data: R (expert: tidyverse, data.table, brms, Stan, JAGS), SQL (certification in progress), Python (introductory), Git/GitHub, Bash, HPC/SLURM\nVisualization & reporting: ggplot2, Shiny, R Markdown, Quarto\nGeospatial: QGIS, ArcGIS, raster and lidar data"
+  },
+  {
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Resume",
+    "section": "Experience",
+    "text": "Experience\n\nData Validator (Contract), Handshake AI\nFeb 2026 – present\nBuild and evaluate QGIS geospatial workflows and validate AI-generated analyses against technical requirements.\n\n\nOperations & Analytics (Part-time), Tahoe Cruises\nMar 2026 – Sep 2026\nBuilt a photo-to-inventory automation for two boats and a storeroom.\n\n\nBiologist (statistical modeling), U.S. Geological Survey, Upper Midwest Environmental Sciences Center\nAug 2023 – Sep 2025\nCo-led turbine-level Bayesian models of bat fatalities at U.S. wind facilities; built national population-trend models; three published USGS software releases.\n\n\nPostdoctoral Researcher, University of Arizona & Arizona State University\nJul 2020 – Aug 2023\nGlobal forest drought risk from NASA GEDI lidar; tree-growth scaling from the International Tree-Ring Data Bank; Bayesian survey modeling of Lyme disease knowledge."
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Resume",
+    "section": "Education",
+    "text": "Education\nPhD, Plant Biology, University of California, Riverside (2020)\nBS, Biological Science, cum laude, Florida State University (2011)"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Teresa Bohner",
+    "section": "",
+    "text": "Data scientist · Bayesian modeling · R · SQL · geospatial\nI build statistical models on large, messy, multi-source data and turn them into estimates people make decisions with.\nMost recently at the U.S. Geological Survey, I co-led the turbine-level models behind estimates of bat fatalities at U.S. wind energy facilities, built to inform siting and operations, and built national population-trend models for a monitoring program drawing on thousands of partner sites. Before that, I modeled global forest drought risk from NASA lidar data and analyzed public-health survey data.\nI’m now bringing that work to industry, in data science and analytics roles in energy, climate, and beyond. Open to remote and Denver-area roles.\n\nSee projects Resume CV Email me"
+  },
+  {
+    "objectID": "index.html#featured-work",
+    "href": "index.html#featured-work",
+    "title": "Teresa Bohner",
+    "section": "Featured work",
+    "text": "Featured work\n\n\nBat fatalities at U.S. wind facilities\nBayesian models in Stan that estimate turbine-level fatalities while correcting for uneven search effort. Part of three published USGS code releases.\nR · Stan · Bayesian hierarchical models\n\n\nForest drought risk from space\nNASA GEDI lidar forest structure combined with future drought projections across emissions scenarios to find the forests most at risk.\nR · HPC/SLURM · remote sensing\n\n\nAll projects →"
+  },
+  {
+    "objectID": "index.html#how-i-work",
+    "href": "index.html#how-i-work",
+    "title": "Teresa Bohner",
+    "section": "How I work",
+    "text": "How I work\n\nData quality first. Most of a project happens before the model: tracing anomalies to their source and reconciling records that don’t line up.\nModels I can defend. I compare competing model structures, check them with simulation, and report uncertainty honestly.\nBuilt for the people using it. From agency managers to boat crews, I design outputs around how people actually work."
   }
 ]

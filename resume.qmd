@@ -3,8 +3,10 @@ title: "Resume"
 ---
 
 ::: {.btn-row}
+[LinkedIn](https://www.linkedin.com/in/teresa-bohner){.solid}
+<!-- Resume PDF button hidden until a general resume.pdf is added:
 [Download resume (PDF)](resume.pdf){.solid}
-[LinkedIn](https://www.linkedin.com/in/teresa-bohner)
+-->
 :::
 
 ## Skills

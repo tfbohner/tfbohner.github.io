@@ -16,6 +16,7 @@ I'm now bringing that work to industry, in data science and analytics roles in e
 ::: {.btn-row}
 [See projects](projects.qmd){.solid}
 [Resume](resume.qmd)
+[CV](cv.qmd)
 [Email me](mailto:teresa.f.bohner@gmail.com)
 :::
 :::
@@ -36,13 +37,6 @@ Bayesian models in Stan that estimate turbine-level fatalities while correcting 
 NASA GEDI lidar forest structure combined with future drought projections across emissions scenarios to find the forests most at risk.
 
 [R · HPC/SLURM · remote sensing]{.tags}
-:::
-
-::: {.card-p}
-### Coors Field and pitch movement [In progress]{.status}
-A hierarchical model of how Denver's altitude changes pitch movement, built on Statcast data with SQL and brms.
-
-[SQL · DuckDB · brms]{.tags}
 :::
 
 :::

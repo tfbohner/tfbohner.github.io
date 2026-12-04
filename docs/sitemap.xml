@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://tfbohner.github.io/resume.html</loc>
-    <lastmod>2026-11-03T20:59:44.899Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tfbohner.github.io/index.html</loc>
-    <lastmod>2026-11-03T20:59:23.753Z</lastmod>
-  </url>
-  <url>
     <loc>https://tfbohner.github.io/cv.html</loc>
-    <lastmod>2026-11-03T22:06:46.454Z</lastmod>
+    <lastmod>2026-11-03T22:07:11.778Z</lastmod>
   </url>
   <url>
     <loc>https://tfbohner.github.io/projects.html</loc>
-    <lastmod>2026-11-03T21:55:20.154Z</lastmod>
+    <lastmod>2026-12-04T17:35:39.708Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tfbohner.github.io/resume.html</loc>
+    <lastmod>2026-12-04T17:58:44.848Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tfbohner.github.io/index.html</loc>
+    <lastmod>2026-12-04T18:00:48.530Z</lastmod>
   </url>
 </urlset>
