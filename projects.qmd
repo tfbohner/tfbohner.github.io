@@ -2,7 +2,7 @@
 title: "Projects"
 ---
 
-**Professional work** is from jobs: what I built, how, and who used it. **Personal projects** are things I build on my own to learn new tools and dig into questions I find fun.
+What I built in research and industry roles: the question, how I approached it, and who used the results.
 
 ## Professional work
 
