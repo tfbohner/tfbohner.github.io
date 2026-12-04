@@ -5,7 +5,7 @@ pagetitle: "Teresa Bohner | Data Scientist"
 ::: {.hero}
 # Teresa Bohner
 
-[Data scientist · Bayesian modeling · R · SQL · geospatial]{.tagline}
+[Data scientist turning messy, multi-source data into decision-ready estimates · Bayesian modeling · R · SQL · geospatial]{.tagline}
 
 [I build statistical models on large, messy, multi-source data and turn them into estimates people make decisions with.]{.lede}
 

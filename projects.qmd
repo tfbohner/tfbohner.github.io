@@ -14,7 +14,7 @@ Co-led the turbine-level analysis and supported the national-scale analysis esti
 
 <dl>
 <dt>Question</dt><dd>How many bats are killed at individual turbines and facilities, when search effort differs widely between sites?</dd>
-<dt>Approach</dt><dd>Bayesian hierarchical models in Stan that account for varying search effort; simulation-based checks and bootstrapping to validate them.</dd>
+<dt>Approach</dt><dd>Bayesian hierarchical models that account for varying search effort (Stan at the turbine scale, JAGS at the national scale); simulation-based checks and bootstrapping to validate them.</dd>
 <dt>Used for</dt><dd>Informing wind-energy siting and operations decisions.</dd>
 <dt>Code</dt><dd>[Turbine-scale release](https://code.usgs.gov/fort/nabat/bats-and-wind/turbine-bats-and-wind) · [National-scale release](https://code.usgs.gov/fort/nabat/bats-and-wind/national-bats-and-wind) (USGS)</dd>
 </dl>
@@ -95,7 +95,7 @@ Shiny apps I built during research for exploring data without writing code.
 - [Tree-ring detrending explorer](https://tfbohner.shinyapps.io/ShinyDetrending/): compare detrending methods on tree-ring series
 - [Drought selection](https://tfbohner.shinyapps.io/DroughtSelection/): explore how drought events are identified in climate records
 - [Growth–climate explorer](https://tfbohner.shinyapps.io/GrowthClimate/): relate tree growth to climate variables
-- [Greenhouse lab companion](https://tfbohner.shinyapps.io/shiny_lab/): an app for undergraduates analyzing their own experiment data
+- [Greenhouse lab companion](https://tfbohner.shinyapps.io/shiny_lab/): an app for undergraduates analyzing their own experiment data ([code](https://github.com/tfbohner/competition-lab-shiny))
 
 ## Tutorials
 

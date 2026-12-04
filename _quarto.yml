@@ -5,7 +5,7 @@ project:
 website:
   title: "Teresa Bohner"
   site-url: "https://tfbohner.github.io"
-  description: "Data scientist: Bayesian modeling, R, SQL, and geospatial analysis."
+  description: "Data scientist turning messy, multi-source data into decision-ready estimates: Bayesian modeling, R, SQL, geospatial."
   navbar:
     left:
       - href: index.qmd
